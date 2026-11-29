@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generated_at": "2026-11-29T04:22:24+00:00",
+  "generated_at": "2026-11-29T05:10:15+00:00",
   "system_live_since": "2026-09-22",
   "corpus": {
     "evidence_items": 11881,
@@ -9,7 +9,7 @@
       "attendance": 28,
       "chatgpt": 1028,
       "claude-ai": 559,
-      "claude-code": 5551,
+      "claude-code": 5552,
       "gmail": 739,
       "gmail-event": 112,
       "gmail-log": 418,
@@ -172,7 +172,7 @@
     },
     {
       "month": "2026-11",
-      "items": 3722,
+      "items": 3723,
       "work": 1057
     }
   ],
@@ -292,8 +292,8 @@
     {
       "date": "2026-11-29",
       "ok": false,
-      "duration_s": 110,
-      "batches": 2
+      "duration_s": 163,
+      "batches": 3
     }
   ],
   "graph": {
